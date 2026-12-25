@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import BlogPost from './components/BlogPost';
-import { Menu, X, BookOpen, User, Linkedin, ArrowUp } from 'lucide-react';
+import { Menu, X, BookOpen, User, ArrowUp } from 'lucide-react';
+import { Linkedin } from './components/BrandIcons';
 
 // Navigation Data
 const SECTIONS = [
